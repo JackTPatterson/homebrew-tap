@@ -1,6 +1,6 @@
 cask "cratebar" do
-  version "1.0"
-  sha256 "cdaac35982e71c1d98a0b8dcbcb9dd3b1849abbe9f2420bd3d24b8a282a5c6e2"
+  version "1.0.2"
+  sha256 "7f5fcf423324e96d87dc5453ac3756929358ffa95dff691301ec006756e17ac1"
 
   url "https://github.com/JackTPatterson/cratebar/releases/download/v#{version}/Cratebar-#{version}.zip"
   name "Cratebar"
