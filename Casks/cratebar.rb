@@ -1,6 +1,6 @@
 cask "cratebar" do
   version "1.0"
-  sha256 "3161f1ac0c6a8653e464af6dccb89501a366613e95eba9b149937660eed73384"
+  sha256 "7d0e7bf21ef6be50e232c3bf810fcef0ba8fb7b9072c32dc64408625f54b9dac"
 
   url "https://github.com/JackTPatterson/cratebar/releases/download/v#{version}/Cratebar-#{version}.zip"
   name "Cratebar"
@@ -8,9 +8,11 @@ cask "cratebar" do
   homepage "https://github.com/JackTPatterson/cratebar"
 
   depends_on formula: ["yt-dlp", "ffmpeg"]
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Cratebar.app"
+
+  zap trash: "~/Library/Preferences/com.jackpatterson.cratebar.plist"
 
   caveats <<~CAVEATS
     Cratebar is ad-hoc signed (not notarized). On first launch:
@@ -20,8 +22,4 @@ cask "cratebar" do
     It uses yt-dlp and ffmpeg (installed automatically) to download and
     convert audio. Set your library folder and format in Settings.
   CAVEATS
-
-  zap trash: [
-    "~/Library/Preferences/com.jackpatterson.cratebar.plist",
-  ]
 end
